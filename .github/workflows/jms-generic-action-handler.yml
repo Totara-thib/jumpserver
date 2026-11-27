@@ -15,7 +15,7 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: jumpserver/action-generic-handler@master
+      - uses: jumpserver/action-generic-handler@2ba1f1d673c3e6b2a654b425a6d49be5dc771fac # master, 2026-10-12
         env:
           GITHUB_TOKEN: ${{ secrets.PRIVATE_TOKEN }}
           I18N_TOKEN: ${{ secrets.I18N_TOKEN }}
@@ -24,7 +24,7 @@ jobs:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
     steps:
-      - uses: jumpserver/action-generic-handler@master
+      - uses: jumpserver/action-generic-handler@2ba1f1d673c3e6b2a654b425a6d49be5dc771fac # master, 2026-10-12
         env:
           GITHUB_TOKEN: ${{ secrets.PRIVATE_TOKEN }}
           I18N_TOKEN: ${{ secrets.I18N_TOKEN }}
@@ -33,7 +33,7 @@ jobs:
     if: github.event_name == 'release'
     runs-on: ubuntu-latest
     steps:
-      - uses: jumpserver/action-generic-handler@master
+      - uses: jumpserver/action-generic-handler@2ba1f1d673c3e6b2a654b425a6d49be5dc771fac # master, 2026-10-12
         env:
           GITHUB_TOKEN: ${{ secrets.PRIVATE_TOKEN }}
           I18N_TOKEN: ${{ secrets.I18N_TOKEN }}

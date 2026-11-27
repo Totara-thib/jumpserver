@@ -43,7 +43,7 @@ jobs:
         run: echo "data=$(echo '${{ github.repository }}' | cut -d '/' -f 1)" >> $GITHUB_OUTPUT
 
       - name: Get Organization public members
-        uses: octokit/request-action@v2.x
+        uses: octokit/request-action@dad4362715b7fb2ddedf9772c8670824af564f0d # v2.4.0
         id: members
         with:
           route: GET /orgs/${{ steps.org_name.outputs.data }}/public_members

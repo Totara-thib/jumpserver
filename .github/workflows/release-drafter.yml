@@ -57,7 +57,7 @@ jobs:
           submodules: recursive
           persist-credentials: false
       - name: Build it and upload
-        uses: jumpserver/action-build-upload-assets@master
+        uses: jumpserver/action-build-upload-assets@f81e671f6e1405ac88ba606160ccde0ea5965ee0 # master, 2024-07-04
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
